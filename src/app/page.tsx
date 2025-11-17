@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -216,8 +216,7 @@ export default function Home() {
               company: "Wanderlust Chronicles",
               rating: 5,
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_34Qgyh3s7JYDSgc82AIVt5yiftd/uploaded-1763394274190-dn1gfkyt.jpg",
-              imageAlt: "Sarah Johnson travel blogger",
-              testimonial: "Euro Trip Tickets made our European adventure absolutely unforgettable. The attention to detail and personalized service exceeded all expectations."
+              imageAlt: "Sarah Johnson travel blogger"
             },
             {
               id: "2",
@@ -226,8 +225,7 @@ export default function Home() {
               company: "Tech Solutions Ltd",
               rating: 5,
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_34Qgyh3s7JYDSgc82AIVt5yiftd/uploaded-1763394275263-3llz2ov6.jpg",
-              imageAlt: "Michael Chen satisfied customer",
-              testimonial: "Professional service and incredible value. The rental car was perfect and the hotels were exactly as promised. Highly recommend for business travelers."
+              imageAlt: "Michael Chen satisfied customer"
             },
             {
               id: "3",
@@ -236,8 +234,7 @@ export default function Home() {
               company: "Creative Studios",
               rating: 5,
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_34Qgyh3s7JYDSgc82AIVt5yiftd/uploaded-1763394276673-c0g0r22b.jpg",
-              imageAlt: "Emma Rodriguez happy traveler",
-              testimonial: "The photography opportunities were endless thanks to the carefully selected locations. Every destination was picture-perfect and Instagram-worthy."
+              imageAlt: "Emma Rodriguez happy traveler"
             },
             {
               id: "4",
@@ -246,8 +243,7 @@ export default function Home() {
               company: "Thompson Enterprises",
               rating: 4,
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_34Qgyh3s7JYDSgc82AIVt5yiftd/uploaded-1763394278104-29h9z2fi.jpg",
-              imageAlt: "David Thompson family vacation",
-              testimonial: "Great family vacation package. The kids loved every moment and we felt safe and well taken care of throughout our European journey."
+              imageAlt: "David Thompson family vacation"
             }
           ]}
         />
